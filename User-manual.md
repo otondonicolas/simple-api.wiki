@@ -26,3 +26,14 @@ Now, we just start the app under `port 8043`
 
 
 
+## JSON REQUEST TO TEST 'INSERT PRODUCT ENDPOINT'
+
+`{
+    "product_item": "veggie sandwich",
+    "product_price": "200",
+    "product_description":"veggie sandwich for all veggie friends",
+    "created_at":"2022-02-03",
+    "is_in_stock": "false"
+}`
+
+
